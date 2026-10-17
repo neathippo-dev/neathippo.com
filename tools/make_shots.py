@@ -6,15 +6,25 @@
 # display - and WebP, which is what makes the whole set cost less than one of the
 # originals.
 #
-# Re-runnable: re-render the shots, run this, commit.
+# The source is the *uncaptioned* game, not the listing slides: since the store shots grew
+# a line of copy over a backdrop, the slides are not the shape of a card here, and the
+# captions are this page's own (index.md). screenshots.py writes the bare game beside each
+# slide, in plain/ - but only for the shots the listing carries, and the listing dropped
+# `buy` and `bank` that this page shows. So render the page's set on its own, bare:
 #
-#     python tools/make_shots.py
+#     python tools/screenshots.py --langs en --no-caption --out <dir> #         --shots table buy deal rob bank tokens dice west_table
+#     python tools/make_shots.py <dir>/en/phone
+#
+# then commit. With no argument it reads the listing's plain/ folder.
 import os
+import sys
 from PIL import Image
 
 from _paths import MEDIA, SITE, require
 
-SRC = os.path.join(MEDIA, "PlayStoreGraphics", "Screenshots", "CrazyPoly3", "en", "phone")
+SRC = (sys.argv[1] if len(sys.argv) > 1 else
+       os.path.join(MEDIA, "PlayStoreGraphics", "Screenshots", "CrazyPoly3", "en", "phone",
+                    "plain"))
 DST = os.path.join(SITE, "assets", "screenshots")
 WIDTH = 720
 QUALITY = 80
@@ -23,24 +33,26 @@ QUALITY = 80
 # CrazyPoly3/tools/feature_graphic.py at exactly 1024x500 (Play's rule), which is also
 # the widest it is ever shown here - the text column is 46rem - so it is not resized,
 # only re-encoded. Note the logo baked into it reads "CrazyPoly Online": that is the
-# game's own Logo.svg as of v3.1.0, not something added for the banner.
+# game's own Logo.svg as of v3.1.0, not something added for the banner. Its board crops
+# come from the listing's plain/ shots, so it is current whenever the listing is.
 FEATURE_SRC = os.path.join(MEDIA, "PlayStoreGraphics", "FeaturedGraphics", "CrazyPoly3",
                            "feature_graphic_en.png")
 FEATURE_DST = os.path.join(SITE, "assets", "feature-graphic.webp")
 
 # The names are the ones SHOTS uses in CrazyPoly3/tools/screenshots.py, which is what
-# rendered the sources. Six of the eight it produces: enough to show the loop, the one
-# mechanic nobody expects, and the second theme, without turning the page into a gallery.
+# rendered the sources: enough to show the loop, the one mechanic nobody expects, what a
+# player can dress the game in, and the second theme, without turning the page into a
+# gallery. An even count, so the two-column grid has no gap at the end.
 # The captions are deliberately not here - they are page copy, and live in index.md so
 # there is only ever one copy of them to edit.
-SHOTS = ["table", "buy", "deal", "rob", "bank", "west_table"]
+SHOTS = ["table", "buy", "deal", "rob", "bank", "tokens", "dice", "west_table"]
 
 require(SRC, "the rendered screenshots")
 os.makedirs(DST, exist_ok=True)
 
 total = 0
 for name in SHOTS:
-    src = os.path.join(SRC, name + ".png")
+    src = require(os.path.join(SRC, name + ".png"), "the %s screenshot" % name)
     im = Image.open(src).convert("RGB")
     h = round(im.height * WIDTH / im.width)
     im = im.resize((WIDTH, h), Image.LANCZOS)

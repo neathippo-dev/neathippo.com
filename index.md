@@ -57,6 +57,16 @@ room, or against the rest of the world.
     <figcaption>The bank: take credit, mortgage what you own, and buy it back before the rent does.</figcaption>
   </figure>
   <figure>
+    <img src="/assets/screenshots/tokens.webp" width="720" height="405" loading="lazy"
+         alt="The token picker, with twelve figures and a row of colours.">
+    <figcaption>Pick your token and its colour &mdash; twelve figures, four of them animated.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/screenshots/dice.webp" width="720" height="405" loading="lazy"
+         alt="The dice picker, with eight dice to choose from.">
+    <figcaption>Roll your own dice: eight to choose from, three of them animated.</figcaption>
+  </figure>
+  <figure>
     <img src="/assets/screenshots/west_table.webp" width="720" height="405" loading="lazy"
          alt="The same board rendered in the Wild West theme.">
     <figcaption>The same game in the Wild West theme, with its own board, art and atmosphere.</figcaption>
