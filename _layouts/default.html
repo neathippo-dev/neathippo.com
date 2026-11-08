@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
 {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
+<!-- The game's own icon, built by tools/make_favicon.py. /favicon.ico is asked for by
+     browsers and crawlers whether linked or not; the PNG is what a tab picks; the touch
+     icon is square and opaque because iOS rounds the corners itself. -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
   :root {
     --ink: #3a2318;
