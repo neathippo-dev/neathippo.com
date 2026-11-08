@@ -12,7 +12,8 @@
 # slide, in plain/ - but only for the shots the listing carries, and the listing dropped
 # `buy` and `bank` that this page shows. So render the page's set on its own, bare:
 #
-#     python tools/screenshots.py --langs en --no-caption --out <dir> #         --shots table buy deal rob bank tokens dice west_table
+#     python tools/screenshots.py --langs en --no-caption --out <dir> \
+#         --shots table buy deal rob bank tokens dice lobby
 #     python tools/make_shots.py <dir>/en/phone
 #
 # then commit. With no argument it reads the listing's plain/ folder.
@@ -33,19 +34,21 @@ QUALITY = 80
 # CrazyPoly3/tools/feature_graphic.py at exactly 1024x500 (Play's rule), which is also
 # the widest it is ever shown here - the text column is 46rem - so it is not resized,
 # only re-encoded. Note the logo baked into it reads "CrazyPoly Online": that is the
-# game's own Logo.svg as of v3.1.0, not something added for the banner. Its board crops
-# come from the listing's plain/ shots, so it is current whenever the listing is.
+# game's own Logo.svg as of v3.1.0, not something added for the banner. Since 3.3 it
+# mounts all three themes, Halloween in front. Its board crops come from the listing's
+# plain/ shots, so it is current whenever the listing is.
 FEATURE_SRC = os.path.join(MEDIA, "PlayStoreGraphics", "FeaturedGraphics", "CrazyPoly3",
                            "feature_graphic_en.png")
 FEATURE_DST = os.path.join(SITE, "assets", "feature-graphic.webp")
 
 # The names are the ones SHOTS uses in CrazyPoly3/tools/screenshots.py, which is what
 # rendered the sources: enough to show the loop, the one mechanic nobody expects, what a
-# player can dress the game in, and the second theme, without turning the page into a
-# gallery. An even count, so the two-column grid has no gap at the end.
+# player can dress the game in, and the online room, without turning the page into a
+# gallery. An even count, so the two-column grid has no gap at the end. The themes are
+# not here: each has a page of its own, with shots from tools/theme_shots.py.
 # The captions are deliberately not here - they are page copy, and live in index.md so
 # there is only ever one copy of them to edit.
-SHOTS = ["table", "buy", "deal", "rob", "bank", "tokens", "dice", "west_table"]
+SHOTS = ["table", "buy", "deal", "rob", "bank", "tokens", "dice", "lobby"]
 
 require(SRC, "the rendered screenshots")
 os.makedirs(DST, exist_ok=True)

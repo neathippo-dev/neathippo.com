@@ -66,6 +66,38 @@
                border: 1px solid var(--rule); border-radius: 10px; background: #fff; }
   .shots figcaption { margin-top: 8px; font-size: 15px; line-height: 1.5;
                       color: var(--ink-soft); }
+  /* Theme cards: the landing page's way into the three theme pages, and the "other
+     themes" row at the foot of each. Whole-card links, so a tap anywhere on one works on
+     a phone. Three across fit the 46rem column at 200px each; auto-fit stacks them on a
+     phone. The image is the theme's board, 16:9 like every other shot on the site. */
+  .theme-cards { display: grid; gap: 20px; margin: 24px 0 8px;
+                 grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .theme-card { display: flex; flex-direction: column; text-decoration: none;
+                color: var(--ink); background: #fff; border: 1px solid var(--rule);
+                border-radius: 12px; overflow: hidden;
+                transition: transform .15s ease, box-shadow .15s ease; }
+  .theme-card:hover, .theme-card:focus-visible {
+    transform: translateY(-2px); box-shadow: 0 6px 18px rgba(58, 35, 24, .12); }
+  .theme-card img { width: 100%; height: auto; display: block;
+                    border-bottom: 1px solid var(--rule); }
+  .theme-card__body { display: flex; flex-direction: column; gap: 6px;
+                      padding: 12px 14px 16px; }
+  .theme-card__name { font-size: 19px; font-weight: 700; line-height: 1.3; }
+  .theme-card__blurb { font-size: 15px; line-height: 1.5; color: var(--ink-soft); }
+  /* The price tag: "Free" or "In the Store". The same pill sits beside a theme page's
+     title. */
+  .theme-card__price, .tag { align-self: flex-start; font-size: 13px; font-weight: 600;
+                             line-height: 1; padding: 5px 9px; border-radius: 999px;
+                             background: #f3e3d6; color: var(--accent); }
+  .theme-card--classic .theme-card__price, .tag--free { background: #e2f0dc; color: #3d7a2a; }
+  /* A theme page: back link, title with its tag, the board big, then the shots. */
+  .crumb { display: inline-block; margin: 0 0 14px; font-size: 15px; text-decoration: none; }
+  .crumb:hover { text-decoration: underline; }
+  .theme-title { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px;
+                 margin: 0 0 18px; }
+  .theme-title h1 { margin: 0; }
+  .theme-hero { width: 100%; height: auto; display: block; margin: 0 0 24px;
+                border: 1px solid var(--rule); border-radius: 12px; background: #fff; }
   /* The online privacy policy carries two tables (legal bases, processors). They are the
      reason Google Sites could not hold this document without being flattened by hand. */
   table { border-collapse: collapse; width: 100%; margin: 20px 0; font-size: 15px; }

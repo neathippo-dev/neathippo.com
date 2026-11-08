@@ -1,0 +1,19 @@
+{%- comment -%}
+  The theme cards: every theme in _data/themes.yml as a link to its page.
+  `except` leaves one out - a theme page lists the other two, not itself.
+{%- endcomment -%}
+<div class="theme-cards">
+{%- for theme in site.data.themes -%}
+  {%- unless theme.id == include.except %}
+  <a class="theme-card theme-card--{{ theme.id }}" href="{{ theme.url }}">
+    <img src="{{ theme.image }}" width="720" height="405" loading="lazy"
+         alt="The {{ theme.name }} board mid-game.">
+    <span class="theme-card__body">
+      <span class="theme-card__name">{{ theme.name }}</span>
+      <span class="theme-card__price">{{ theme.price }}</span>
+      <span class="theme-card__blurb">{{ theme.blurb }}</span>
+    </span>
+  </a>
+  {%- endunless -%}
+{%- endfor %}
+</div>

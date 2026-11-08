@@ -1,0 +1,27 @@
+# The game's three themes, in the order the landing page shows them. One list, read by
+# _includes/theme_cards.html on the landing page and at the foot of every theme page, so
+# a theme's name, blurb or price tag is only ever written here.
+#
+# `price` is deliberately not a number of coins: prices are set from the server's
+# app_config and change with sales, and a page that names a price is wrong the day one
+# starts. "In the Store" stays true.
+- id: classic
+  name: Classic
+  url: /themes/classic/
+  image: /assets/themes/classic/board.webp
+  price: Free
+  blurb: Bright, modern and the one everybody starts with — cities, factories and an airport to fight over.
+
+- id: halloween
+  name: Halloween
+  url: /themes/halloween/
+  image: /assets/themes/halloween/board.webp
+  price: In the Store
+  blurb: A night board with rules of its own — six heroes with powers, zombie robots and the Full Moon.
+
+- id: west
+  name: Wild West
+  url: /themes/west/
+  image: /assets/themes/west/board.webp
+  price: In the Store
+  blurb: The same game on an old frontier map — gold mines, saloons and a bank worth riding in on.

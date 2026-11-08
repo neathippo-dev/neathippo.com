@@ -5,7 +5,7 @@ description: "CrazyPoly - a free board game about property, rent and ruthless de
 permalink: /
 ---
 
-<img class="hero" src="/assets/feature-graphic.webp" width="1024" height="500" alt="CrazyPoly - the classic and Wild West boards side by side, under the game's logo.">
+<img class="hero" src="/assets/feature-graphic.webp" width="1024" height="500" alt="CrazyPoly - the Halloween, classic and Wild West boards fanned out under the game's logo.">
 
 # CrazyPoly
 
@@ -27,6 +27,13 @@ room, or against the rest of the world.
 <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.neathippo.crazypolyfree">
   <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
 </a>
+
+<h2 id="themes">Three themes</h2>
+
+One game, three boards to play it on. The classic one comes with the game; the other two
+are in the in-game Store. Tap a theme for a closer look.
+
+{% include theme_cards.html %}
 
 ## A look at it
 
@@ -67,9 +74,9 @@ room, or against the rest of the world.
     <figcaption>Roll your own dice: eight to choose from, three of them animated.</figcaption>
   </figure>
   <figure>
-    <img src="/assets/screenshots/west_table.webp" width="720" height="405" loading="lazy"
-         alt="The same board rendered in the Wild West theme.">
-    <figcaption>The same game in the Wild West theme, with its own board, art and atmosphere.</figcaption>
+    <img src="/assets/screenshots/lobby.webp" width="720" height="405" loading="lazy"
+         alt="An online room: four seats, ready ticks and a room code to share.">
+    <figcaption>An online room: invite a friend by code, fill the rest with robots, and agree on the dice and the theme.</figcaption>
   </figure>
 </div>
 
@@ -87,14 +94,15 @@ At an online table, tap an emoji to say what you think of a deal without typing 
 And if you suspect the dice of having it in for you, Dice Stats shows every roll the
 game has actually made.
 
-Available in eleven languages, and every mode except the online one works with no
+Available in twelve languages, and every mode except the online one works with no
 connection at all.
 
 ## Support
 
 Something broken, or a question? Write to
 [support@neathippo.com](mailto:support@neathippo.com) — it reaches the person who wrote
-the game.
+the game. Ideas, bug reports and votes on what comes next are welcome on our
+[Discord](https://discord.gg/SatZ25FQc) too.
 
 <a class="play-badge play-badge--end" href="https://play.google.com/store/apps/details?id=com.neathippo.crazypolyfree">
   <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
