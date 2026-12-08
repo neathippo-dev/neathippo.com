@@ -5,7 +5,7 @@ description: "CrazyPoly - a free board game about property, rent and ruthless de
 permalink: /
 ---
 
-<img class="hero" src="/assets/feature-graphic.webp" width="1024" height="500" alt="CrazyPoly - the Halloween, classic and Wild West boards fanned out under the game's logo.">
+<img class="hero" src="/assets/feature-graphic.webp" width="1024" height="500" alt="CrazyPoly - the classic, Wild West, Halloween and Christmas boards fanned out under the game's logo.">
 
 # CrazyPoly
 
@@ -28,10 +28,12 @@ room, or against the rest of the world.
   <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
 </a>
 
-<h2 id="themes">Three themes</h2>
+<h2 id="themes">Four themes</h2>
 
-One game, three boards to play it on. The classic one comes with the game; the other two
-are in the in-game Store. Tap a theme for a closer look.
+One game, four boards to play it on. The classic one comes with the game; the other
+three are in the in-game Store. Classic and Wild West play by the same rules, while
+Christmas and Halloween each bring rules of their own, with heroes. Tap a theme for a
+closer look.
 
 {% include theme_cards.html %}
 
@@ -89,8 +91,12 @@ are in the in-game Store. Tap a theme for a closer look.
 - **Same device** — pass and play around one phone or tablet
 - **Wi-Fi / LAN** — everyone on one network, no internet needed
 - **Robots** — easy, medium and hard, and the hard ones play to win
+- **Leaderboard** — online games count towards a world leaderboard, and first place in
+  an online game pays coins
 
-At an online table, tap an emoji to say what you think of a deal without typing a word.
+At an online table, tap an emoji to say what you think of a deal without typing a word,
+or ask the table for a pause when life gets in the way. Short of cash? Put a business up
+for auction and let the other players bid for it.
 And if you suspect the dice of having it in for you, Dice Stats shows every roll the
 game has actually made.
 

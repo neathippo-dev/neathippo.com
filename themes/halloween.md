@@ -88,7 +88,8 @@ brains and gets paid for it &mdash; the Glutton twice over.
 - **The Treasure Chest** deals only good cards, and Chance gains five cards of its own
   that all bite.
 
-Halloween is played with one die, online or offline, against people or zombies.
+Halloween is played with one die or two, as the table chooses, online or offline,
+against people or zombies.
 
 ## A look at it
 

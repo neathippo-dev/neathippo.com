@@ -1,8 +1,9 @@
 {%- comment -%}
   The theme cards: every theme in _data/themes.yml as a link to its page.
-  `except` leaves one out - a theme page lists the other two, not itself.
+  `except` leaves one out - a theme page lists the other three, not itself. The full set
+  of four goes two by two (theme-cards--all); the other three sit in one row.
 {%- endcomment -%}
-<div class="theme-cards">
+<div class="theme-cards{% unless include.except %} theme-cards--all{% endunless %}">
 {%- for theme in site.data.themes -%}
   {%- unless theme.id == include.except %}
   <a class="theme-card theme-card--{{ theme.id }}" href="{{ theme.url }}">

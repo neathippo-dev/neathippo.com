@@ -1,4 +1,4 @@
-# Renders and encodes the screenshots on the three theme pages (/themes/<theme>/).
+# Renders and encodes the screenshots on the four theme pages (/themes/<theme>/).
 #
 # The landing page's gallery comes from the Play listing's renders (make_shots.py), but
 # the listing only carries one board per theme. A theme page wants a handful of the same
@@ -46,6 +46,11 @@ THEMES = {
                   ("skill_night", "hero_night", None)],
     "west": [("board", "board", 3), ("buy", "buy", None), ("deal", "deal", None),
              ("rob", "rob", None), ("card", "card", None)],
+    # Christmas deals on Halloween's layout, so `card` and `deal` miss the same way, and
+    # it has no bank robbery at all (the Fireplace stands there). Its heroes' powers have
+    # no harness shots yet, so there is no second gallery.
+    "christmas": [("board", "board", 2), ("heroes", "heroes", None),
+                  ("lobby", "lobby", None), ("bank", "bank", None), ("buy", "buy", None)],
 }
 
 # Seat 0's hero for each charged-skill shot (cp::Hero: 2 Pumpkin, 3 Witch, 5 Vampire).

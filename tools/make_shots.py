@@ -34,8 +34,8 @@ QUALITY = 80
 # CrazyPoly3/tools/feature_graphic.py at exactly 1024x500 (Play's rule), which is also
 # the widest it is ever shown here - the text column is 46rem - so it is not resized,
 # only re-encoded. Note the logo baked into it reads "CrazyPoly Online": that is the
-# game's own Logo.svg as of v3.1.0, not something added for the banner. Since 3.3 it
-# mounts all three themes, Halloween in front. Its board crops come from the listing's
+# game's own Logo.svg as of v3.1.0, not something added for the banner. Since 3.4 it
+# mounts all four themes. Its board crops come from the listing's
 # plain/ shots, so it is current whenever the listing is.
 FEATURE_SRC = os.path.join(MEDIA, "PlayStoreGraphics", "FeaturedGraphics", "CrazyPoly3",
                            "feature_graphic_en.png")

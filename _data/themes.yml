@@ -1,4 +1,4 @@
-# The game's three themes, in the order the landing page shows them. One list, read by
+# The game's four themes, in the order the landing page shows them. One list, read by
 # _includes/theme_cards.html on the landing page and at the foot of every theme page, so
 # a theme's name, blurb or price tag is only ever written here.
 #
@@ -11,6 +11,13 @@
   image: /assets/themes/classic/board.webp
   price: Free
   blurb: Bright, modern and the one everybody starts with — cities, factories and an airport to fight over.
+
+- id: christmas
+  name: Christmas
+  url: /themes/christmas/
+  image: /assets/themes/christmas/board.webp
+  price: In the Store
+  blurb: A snowy board with rules of its own — six winter heroes, the Mouse King's army and Midnight every seven rounds.
 
 - id: halloween
   name: Halloween
