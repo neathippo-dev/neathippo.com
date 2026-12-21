@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "Christmas theme"
-description: "CrazyPoly's Christmas theme: a snowy board with rules of its own - six winter heroes with powers, the Mouse King's army, Midnight, an Ice Rink, a Christmas Tree and a Fireplace."
+title: "Christmas game mode"
+description: "CrazyPoly's Christmas game mode: a snowy board with rules of its own - six winter heroes with powers, the Mouse King's army, Midnight, an Ice Rink, a Christmas Tree and a Fireplace."
 permalink: /themes/christmas/
 ---
 
-<a class="crumb" href="/#themes">&larr; All themes</a>
+<a class="crumb" href="/#themes">&larr; All game modes</a>
 
 <div class="theme-title">
   <h1>Christmas</h1>
@@ -15,7 +15,7 @@ permalink: /themes/christmas/
 <img class="theme-hero" src="/assets/themes/christmas/board.webp" width="720" height="405"
      alt="The Christmas board mid-game: snow, a big Christmas tree in the middle, Santa's turn and a mouse in the Ice Cave.">
 
-The Christmas theme is a game of its own. It is a snowy board with rules of its own:
+The Christmas game mode is a game of its own. It is a snowy board with rules of its own:
 every player picks a winter hero with a power, the robots play as the Mouse King's
 army, and Midnight decides when the powers wake up. The goal is the same as ever
 &mdash; buy, build, charge rent and be the last one standing &mdash; but the ways to get
@@ -97,12 +97,12 @@ or mice.
   </figure>
   <figure>
     <img src="/assets/themes/christmas/bank.webp" width="720" height="405" loading="lazy"
-         alt="The bank in the Christmas theme: mortgage, credit and redeem.">
+         alt="The bank in the Christmas game mode: mortgage, credit and redeem.">
     <figcaption>The bank works the same: credit, mortgages and buying back what you mortgaged.</figcaption>
   </figure>
 </div>
 
-## Other themes
+## Other game modes
 
 {% include theme_cards.html except="christmas" %}
 

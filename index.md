@@ -28,11 +28,11 @@ room, or against the rest of the world.
   <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
 </a>
 
-<h2 id="themes">Four themes</h2>
+<h2 id="themes">Four game modes</h2>
 
 One game, four boards to play it on. The classic one comes with the game; the other
 three are in the in-game Store. Classic and Wild West play by the same rules, while
-Christmas and Halloween each bring rules of their own, with heroes. Tap a theme for a
+Christmas and Halloween each bring rules of their own, with heroes. Tap a game mode for a
 closer look.
 
 {% include theme_cards.html %}
@@ -78,7 +78,7 @@ closer look.
   <figure>
     <img src="/assets/screenshots/lobby.webp" width="720" height="405" loading="lazy"
          alt="An online room: four seats, ready ticks and a room code to share.">
-    <figcaption>An online room: invite a friend by code, fill the rest with robots, and agree on the dice and the theme.</figcaption>
+    <figcaption>An online room: invite a friend by code, fill the rest with robots, and agree on the dice and the game mode.</figcaption>
   </figure>
 </div>
 
@@ -91,14 +91,16 @@ closer look.
 - **Same device** — pass and play around one phone or tablet
 - **Wi-Fi / LAN** — everyone on one network, no internet needed
 - **Robots** — easy, medium and hard, and the hard ones play to win
-- **Leaderboard** — online games count towards a world leaderboard, and first place in
-  an online game pays coins
+- **Leaderboard** — online games count towards monthly and all-time leaderboards; first
+  place in an online game pays coins, and the top three players win bonus coins every
+  month
 
 At an online table, tap an emoji to say what you think of a deal without typing a word,
 or ask the table for a pause when life gets in the way. Short of cash? Put a business up
-for auction and let the other players bid for it.
+for auction and let the other players bid for it — mortgaged businesses included, and
+the bank auctions a bankrupt player's estate too.
 And if you suspect the dice of having it in for you, Dice Stats shows every roll the
-game has actually made.
+game has actually made, alongside your own statistics for every game mode.
 
 Available in twelve languages, and every mode except the online one works with no
 connection at all.

@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "Halloween theme"
-description: "CrazyPoly's Halloween theme: a night board with rules of its own - six heroes with powers, zombie robots, the Full Moon, a Portal and the Cemetery."
+title: "Halloween game mode"
+description: "CrazyPoly's Halloween game mode: a night board with rules of its own - six heroes with powers, zombie robots, the Full Moon, a Portal and the Cemetery."
 permalink: /themes/halloween/
 ---
 
-<a class="crumb" href="/#themes">&larr; All themes</a>
+<a class="crumb" href="/#themes">&larr; All game modes</a>
 
 <div class="theme-title">
   <h1>Halloween</h1>
@@ -15,7 +15,7 @@ permalink: /themes/halloween/
 <img class="theme-hero" src="/assets/themes/halloween/board.webp" width="720" height="405"
      alt="The Halloween board at night: a haunted house under the moon, a laughing pumpkin and a zombie on the Cemetery.">
 
-The Halloween theme is not just a new coat of paint. It is a night board with rules of
+The Halloween game mode is not just a new coat of paint. It is a night board with rules of
 its own: every player picks a hero with a power, the robots rise as zombies, and the Full
 Moon decides when the powers wake up. The goal is the same as ever &mdash; buy, build,
 charge rent and be the last one standing &mdash; but the shortcuts are new.
@@ -106,17 +106,17 @@ against people or zombies.
   </figure>
   <figure>
     <img src="/assets/themes/halloween/bank.webp" width="720" height="405" loading="lazy"
-         alt="The bank in the Halloween theme: mortgage, credit and redeem.">
+         alt="The bank in the Halloween game mode: mortgage, credit and redeem.">
     <figcaption>The bank works the same: credit, mortgages and buying back what you mortgaged.</figcaption>
   </figure>
   <figure>
     <img src="/assets/themes/halloween/rob.webp" width="720" height="405" loading="lazy"
-         alt="Robbing the bank in the Halloween theme, with the odds shown.">
+         alt="Robbing the bank in the Halloween game mode, with the odds shown.">
     <figcaption>Rob the bank, if you dare &mdash; get caught and it is the Cemetery, not the jail.</figcaption>
   </figure>
 </div>
 
-## Other themes
+## Other game modes
 
 {% include theme_cards.html except="halloween" %}
 

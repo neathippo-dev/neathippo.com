@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "Classic theme"
-description: "CrazyPoly's Classic theme: the bright, modern board the game comes with - free for everyone."
+title: "Classic game mode"
+description: "CrazyPoly's Classic game mode: the bright, modern board the game comes with - free for everyone."
 permalink: /themes/classic/
 ---
 
-<a class="crumb" href="/#themes">&larr; All themes</a>
+<a class="crumb" href="/#themes">&larr; All game modes</a>
 
 <div class="theme-title">
   <h1>Classic</h1>
@@ -60,7 +60,7 @@ the table their own way.
   </figure>
 </div>
 
-## Other themes
+## Other game modes
 
 {% include theme_cards.html except="classic" %}
 

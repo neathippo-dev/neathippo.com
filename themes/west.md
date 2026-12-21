@@ -1,11 +1,11 @@
 ---
 layout: default
-title: "Wild West theme"
-description: "CrazyPoly's Wild West theme: the same game on an old frontier map - farms, mines, saloons and a bank worth riding in on."
+title: "Wild West game mode"
+description: "CrazyPoly's Wild West game mode: the same game on an old frontier map - farms, mines, saloons and a bank worth riding in on."
 permalink: /themes/west/
 ---
 
-<a class="crumb" href="/#themes">&larr; All themes</a>
+<a class="crumb" href="/#themes">&larr; All game modes</a>
 
 <div class="theme-title">
   <h1>Wild West</h1>
@@ -15,7 +15,7 @@ permalink: /themes/west/
 <img class="theme-hero" src="/assets/themes/west/board.webp" width="720" height="405"
      alt="The Wild West board mid-game: an old map of the Americas, parchment panels and a cowboy token.">
 
-Saddle up. The Wild West theme plays by the same rules as the Classic one, on a board
+Saddle up. The Wild West game mode plays by the same rules as the Classic one, on a board
 drawn from scratch: an old map of the frontier, parchment and leather, and businesses
 you would find on the trail.
 
@@ -26,7 +26,7 @@ you would find on the trail.
 - **The roads.** Wagons stand in for the trains.
 - **The robbery.** Ride up to the bank on horseback &mdash; and ride on to the jail if it
   goes wrong.
-- **The look.** Every dialog, button and panel is redrawn for the theme, down to the
+- **The look.** Every dialog, button and panel is redrawn for the game mode, down to the
   history feed.
 
 Everything else is the CrazyPoly you know: buy, complete a chain, build, deal, and charge
@@ -48,17 +48,17 @@ robots, with one die or two.
   </figure>
   <figure>
     <img src="/assets/themes/west/deal.webp" width="720" height="405" loading="lazy"
-         alt="The deal screen in the Wild West theme.">
+         alt="The deal screen in the Wild West game mode.">
     <figcaption>Horse-trading: businesses and cash, both ways across the table.</figcaption>
   </figure>
   <figure>
     <img src="/assets/themes/west/rob.webp" width="720" height="405" loading="lazy"
-         alt="Robbing the bank in the Wild West theme: a rider in front of the bank, with the odds.">
+         alt="Robbing the bank in the Wild West game mode: a rider in front of the bank, with the odds.">
     <figcaption>Ride in and rob the bank &mdash; or ride out to the jail.</figcaption>
   </figure>
 </div>
 
-## Other themes
+## Other game modes
 
 {% include theme_cards.html except="west" %}
 
