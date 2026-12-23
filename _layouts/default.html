@@ -72,6 +72,38 @@
                border: 1px solid var(--rule); border-radius: 10px; background: #fff; }
   .shots figcaption { margin-top: 8px; font-size: 15px; line-height: 1.5;
                       color: var(--ink-soft); }
+  /* A screenshot that opens full screen: _includes/lightbox.html wraps each in a button. */
+  .zoom { display: block; width: 100%; padding: 0; border: 0; background: none;
+          font: inherit; color: inherit; cursor: zoom-in; }
+  .lightbox { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none;
+              max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden;
+              background: #17100c; color: #fff; cursor: zoom-out; }
+  .lightbox[open] { display: grid; grid-template: minmax(0, 1fr) auto / minmax(0, 1fr); }
+  .lightbox img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .lightbox__caption { margin: 0; padding: 10px 20px 14px; text-align: center;
+                       font-size: 15px; line-height: 1.5; }
+  .lightbox__caption:empty { display: none; }
+  .lightbox button { position: absolute; display: grid; place-items: center; width: 48px;
+                     height: 48px; padding: 0; border: 0; border-radius: 50%;
+                     background: rgba(23, 16, 12, .7); color: #fff; cursor: pointer; }
+  /* Drawn rather than typed: a font sets its own x and arrows off centre. */
+  .lightbox svg { width: 22px; height: 22px; display: block; fill: none; stroke: currentColor;
+                  stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .lightbox button:hover, .lightbox button:focus-visible { background: var(--accent); }
+  .lightbox .lightbox__close { top: 12px; right: 12px; }
+  .lightbox .lightbox__prev { left: 12px; top: calc(50% - 24px); }
+  .lightbox .lightbox__next { right: 12px; top: calc(50% - 24px); }
+  html:has(.lightbox[open]) { overflow: hidden; }
+  /* A phone held upright: the game is landscape, and across the narrow side the picture
+     would be no larger than it is on the page. So it lies on its side and fills the
+     screen, with the buttons in the bands left above and below it. Turning the phone
+     brings the ordinary layout back. */
+  @media (max-width: 700px) and (orientation: portrait) {
+    .lightbox img { position: absolute; left: 50%; top: 50%; width: 100vh; width: 100dvh;
+                    height: 100vw; max-width: none; transform: translate(-50%, -50%) rotate(90deg); }
+    .lightbox__caption { display: none; }
+    .lightbox .lightbox__prev, .lightbox .lightbox__next { top: auto; bottom: 12px; }
+  }
   /* The trailer: a frame of it with YouTube's own icon as the play button, the whole
      picture one link. The icon is the footer's file, as is; it only grows a little under
      the pointer. 88px wide on a desktop, less on a phone. */
@@ -153,5 +185,6 @@
     <a href="/terms-and-conditions/">Terms &amp; Conditions</a> &middot;
     <a href="mailto:support@neathippo.com">support@neathippo.com</a>
   </footer>
+  {% include lightbox.html %}
 </body>
 </html>

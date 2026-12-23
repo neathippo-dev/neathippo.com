@@ -1,10 +1,9 @@
 # Builds web copies of the Play Store screenshots for the landing page.
 #
 # The source set is what CrazyPoly3/tools/screenshots.py renders (1920x1080 PNG, ~11MB
-# for eight), which is right for Play and far too heavy for a page. These are 720px wide
-# - twice the ~340px a card occupies in the two-column grid, so they stay sharp on a 2x
-# display - and WebP, which is what makes the whole set cost less than one of the
-# originals.
+# for eight), which is right for Play and far too heavy for a page. _encode.py says what
+# each becomes here: a 720px WebP for the page and a full-size one for the full-screen
+# view.
 #
 # The source is the *uncaptioned* game, not the listing slides: since the store shots grew
 # a line of copy over a backdrop, the slides are not the shape of a card here, and the
@@ -21,14 +20,13 @@ import os
 import sys
 from PIL import Image
 
+from _encode import QUALITY, save_shot
 from _paths import MEDIA, SITE, require
 
 SRC = (sys.argv[1] if len(sys.argv) > 1 else
        os.path.join(MEDIA, "PlayStoreGraphics", "Screenshots", "CrazyPoly3", "en", "phone",
                     "plain"))
 DST = os.path.join(SITE, "assets", "screenshots")
-WIDTH = 720
-QUALITY = 80
 
 # The Play listing's feature graphic, reused as the page's hero. Rendered by
 # CrazyPoly3/tools/feature_graphic.py at exactly 1024x500 (Play's rule), which is also
@@ -56,16 +54,11 @@ os.makedirs(DST, exist_ok=True)
 total = 0
 for name in SHOTS:
     src = require(os.path.join(SRC, name + ".png"), "the %s screenshot" % name)
-    im = Image.open(src).convert("RGB")
-    h = round(im.height * WIDTH / im.width)
-    im = im.resize((WIDTH, h), Image.LANCZOS)
-    out = os.path.join(DST, name + ".webp")
-    im.save(out, "WEBP", quality=QUALITY, method=6)
-    size = os.path.getsize(out)
-    total += size
-    print("%-14s %dx%d  %6.1f KB" % (name, WIDTH, h, size / 1024))
+    page, full = save_shot(src, os.path.join(DST, name))
+    total += page
+    print("%-14s %6.1f KB, full %6.1f KB" % (name, page / 1024, full / 1024))
 
-print("\ntotal %.0f KB for %d shots" % (total / 1024, len(SHOTS)))
+print("\ntotal %.0f KB on the page for %d shots" % (total / 1024, len(SHOTS)))
 
 require(FEATURE_SRC, "the feature graphic")
 feature = Image.open(FEATURE_SRC).convert("RGB")

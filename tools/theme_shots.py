@@ -4,7 +4,7 @@
 # the listing only carries one board per theme. A theme page wants a handful of the same
 # theme - its board, buying, the bank, a robbery - so this asks the game's own store-shot
 # harness (CrazyPoly3/test/manual/preview_store_shot.tscn) for exactly those, bare, and
-# re-encodes them the way make_shots.py does: 720px wide WebP.
+# re-encodes them the way make_shots.py does (_encode.py).
 #
 #     python tools/theme_shots.py            # render everything, then encode
 #     python tools/theme_shots.py --encode   # encode what a previous run left in OUT
@@ -21,12 +21,9 @@ import os
 import sys
 import tempfile
 
-from PIL import Image
-
+from _encode import save_shot
 from _paths import GAME, SITE, require
 
-WIDTH = 720
-QUALITY = 80
 # The full-size renders. Outside the site so they are never committed or served.
 OUT = os.path.join(tempfile.gettempdir(), "neathippo_theme_shots")
 DST = os.path.join(SITE, "assets", "themes")
@@ -96,13 +93,10 @@ def encode():
         for name, _, _ in entries:
             src = require(os.path.join(src_dir, "%s_%s.png" % (theme, name)),
                           "the %s %s render" % (theme, name))
-            im = Image.open(src).convert("RGB")
-            im = im.resize((WIDTH, round(im.height * WIDTH / im.width)), Image.LANCZOS)
-            out = os.path.join(DST, theme, name + ".webp")
-            im.save(out, "WEBP", quality=QUALITY, method=6)
-            total += os.path.getsize(out)
-            print("%-10s %-7s %5.1f KB" % (theme, name, os.path.getsize(out) / 1024))
-    print("\ntotal %.0f KB" % (total / 1024))
+            page, full = save_shot(src, os.path.join(DST, theme, name))
+            total += page
+            print("%-10s %-13s %5.1f KB, full %5.1f KB" % (theme, name, page / 1024, full / 1024))
+    print("\ntotal %.0f KB on the pages" % (total / 1024))
 
 
 if __name__ == "__main__":
