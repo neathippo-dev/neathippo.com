@@ -72,6 +72,18 @@
                border: 1px solid var(--rule); border-radius: 10px; background: #fff; }
   .shots figcaption { margin-top: 8px; font-size: 15px; line-height: 1.5;
                       color: var(--ink-soft); }
+  /* The trailer: a frame of it with YouTube's own icon as the play button, the whole
+     picture one link. The icon is the footer's file, as is; it only grows a little under
+     the pointer. 88px wide on a desktop, less on a phone. */
+  .trailer { margin: 24px 0 28px; }
+  .trailer a { position: relative; display: block; }
+  .trailer__shot { width: 100%; height: auto; display: block;
+                   border: 1px solid var(--rule); border-radius: 12px; background: #fff; }
+  .trailer__play { position: absolute; inset: 0; margin: auto; height: auto;
+                   width: clamp(64px, 12%, 88px); transition: transform .15s ease; }
+  .trailer a:hover .trailer__play, .trailer a:focus-visible .trailer__play { transform: scale(1.08); }
+  .trailer figcaption { margin-top: 8px; font-size: 15px; line-height: 1.5;
+                        color: var(--ink-soft); }
   /* Theme cards: the landing page's way into the four theme pages, and the "other
      themes" row at the foot of each. Whole-card links, so a tap anywhere on one works on
      a phone. The other three fit the 46rem column at 200px each; all four would leave

@@ -39,6 +39,21 @@ closer look.
 
 ## A look at it
 
+<!--
+  A picture that links to YouTube, not an embedded player: the player would load YouTube's
+  scripts and cookies for every visitor, which the privacy policy would then have to cover.
+  The picture is the frame at 0:45 of the English promo video (CrazyPoly3/docs/store/README.md),
+  scaled to 1280x720 - not the YouTube thumbnail, which repeats the hero above.
+-->
+<figure class="trailer">
+  <a href="https://www.youtube.com/watch?v=XF-yXLoHikI" target="_blank" rel="noopener">
+    <img class="trailer__shot" src="/assets/trailer.webp" width="1280" height="720" loading="lazy"
+         alt="Watch the CrazyPoly trailer on YouTube">
+    <img class="trailer__play" src="/assets/social/youtube.svg" width="88" height="62" alt="">
+  </a>
+  <figcaption>The trailer (1:23): the real game, in all four modes. Opens on YouTube.</figcaption>
+</figure>
+
 <div class="shots">
   <figure>
     <img src="/assets/screenshots/table.webp" width="720" height="405" loading="lazy"
@@ -110,7 +125,7 @@ connection at all.
 Something broken, or a question? Write to
 [support@neathippo.com](mailto:support@neathippo.com) — it reaches the person who wrote
 the game. Ideas, bug reports and votes on what comes next are welcome on our
-[Discord](https://discord.gg/SatZ25FQc) too.
+[Discord](https://discord.gg/SatZ25FQc){:target="_blank" rel="noopener"} too.
 
 <a class="play-badge play-badge--end" href="https://play.google.com/store/apps/details?id=com.neathippo.crazypolyfree">
   <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
