@@ -119,6 +119,13 @@
     border-top: 1px solid var(--rule); color: var(--ink-soft); font-size: 15px;
   }
   footer.site a { color: var(--ink-soft); }
+  /* The channel icons, each in a 44px link: a comfortable target for a thumb. The
+     negative margin lines the first mark up with the text below it. */
+  .social { display: flex; gap: 4px; margin: 0 0 10px -6.5px; }
+  .social a { display: grid; place-items: center; width: 44px; height: 44px;
+              border-radius: 10px; transition: background .15s ease; }
+  .social a:hover, .social a:focus-visible { background: #f0e9df; }
+  .social img { display: block; }
 </style>
 </head>
 <body>
@@ -127,6 +134,7 @@
     {{ content }}
   </main>
   <footer class="site">
+    {% include social_links.html %}
     <!-- Trailing slashes match the permalinks in the front matter. Without them every
          click costs a 301 to the slashed form, on every page. -->
     <a href="/privacy-policy/">Privacy Policy</a> &middot;
