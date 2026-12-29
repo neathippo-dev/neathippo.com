@@ -3,7 +3,8 @@
 #
 # Like theme_shots.py, it asks the game's store-shot harness
 # (CrazyPoly3/test/manual/preview_store_shot.tscn) for bare shots and encodes them the way
-# every other picture here is (_encode.py).
+# every other picture here is (_encode.py). What that harness cannot show comes from a
+# preview scene of its own, one run of the game a shot: `scene` in ARTICLES.
 #
 #     python tools/news_shots.py teams            # render the article's shots, then encode
 #     python tools/news_shots.py teams --encode   # encode what a previous run left in OUT
@@ -25,8 +26,27 @@ DST = os.path.join(SITE, "assets", "news")
 
 # `shots`: file name -> what its job asks of the harness. `board` is the big picture at the
 # top of the page and on its card; the rest are the gallery - an even count, so the
-# two-column grid has no gap.
+# two-column grid has no gap. With `scene`, a preview scene of the game's test/manual, a
+# shot is that scene's arguments instead, and `names` the players on it by language.
 ARTICLES = {
+    "monthly-prizes": {
+        "langs": ["en", "uk"],
+        "scene": "preview_leaderboard_screen",
+        "names": {
+            "en": "Emma,Alex,Liam,Sophia,Noah,Olivia,Jack,Mia",
+            "uk": "Олена,Дмитро,Марко,Софія,Тарас,Ірина,Андрій,Катерина",
+        },
+        "shots": {
+            "board": {},
+            "help": {"prize_help": 1, "shoot_frames": 90},
+            "few_games": {"ineligible": 1},
+            "christmas": {"board": "christmas", "names": {
+                "en": "Lucas,Alex,Grace,Henry,Ella,Oscar,Ruby,Leo",
+                "uk": "Максим,Дмитро,Юлія,Богдан,Оксана,Назар,Марія,Левко",
+            }},
+            "prize": {"prize_dialog": 1, "rank": 2, "shoot_frames": 120},
+        },
+    },
     "teams": {
         "langs": ["en", "uk"],
         "shots": {
@@ -44,8 +64,33 @@ def render_path(article, lang, name):
     return os.path.join(OUT, article, lang, name + ".png")
 
 
+def render_scene(article):
+    """One run of the game a shot. 1600x900, because this is the window itself and a
+    1920x1080 one does not fit the monitor beside the taskbar."""
+    import run_godot
+    from export import find_godot
+
+    wants = ARTICLES[article]
+    for lang in wants["langs"]:
+        for name, options in wants["shots"].items():
+            out = render_path(article, lang, name)
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            # A shot that was not taken must not pass for the one a previous run left.
+            if os.path.exists(out):
+                os.remove(out)
+            options = {"lang": lang, "out": out.replace("\\", "/"), **options,
+                       "names": options.get("names", wants["names"])[lang]}
+            args = ["--path", GAME, "--resolution", "1600x900",
+                    "res://test/manual/%s.tscn" % wants["scene"], "--",
+                    *("%s=%s" % pair for pair in options.items())]
+            run_godot.run(find_godot(None), run_godot.muted(args), offscreen=True)
+
+
 def render(article):
     sys.path.insert(0, require(os.path.join(GAME, "tools"), "the game's tools folder"))
+    if "scene" in ARTICLES[article]:
+        render_scene(article)
+        return
     import screenshots as ss  # noqa: E402 - the game's own Godot finder and player names
     import run_godot
     from export import find_godot
