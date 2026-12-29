@@ -1,0 +1,2 @@
+{%- assign month = include.date | date: "%-m" | minus: 1 -%}
+<time datetime="{{ include.date | date: "%Y-%m-%d" }}">{{ include.date | date: "%-d" }} {{ site.data.news_ui[page.lang].months[month] }} {{ include.date | date: "%Y" }}</time>

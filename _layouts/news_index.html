@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- comment -%} The list of news articles in the page's language, under the page's own text. {%- endcomment -%}
+<div class="news-bar">
+  <h1>{{ page.title }}</h1>
+  {% include news_lang.html %}
+</div>
+
+{{ content }}
+
+
+{%- assign ui = site.data.news_ui[page.lang] -%}
+{%- assign articles = site.pages | where: "layout", "news" | where: "lang", page.lang | sort: "date" | reverse -%}
+<div class="news-list">
+{%- for item in articles %}
+  <a class="theme-card news-card" href="{{ item.url }}">
+    <img src="{{ item.image }}" width="720" height="405" alt="">
+    <span class="theme-card__body">
+      <span class="news-meta">{% include news_date.html date=item.date %} &middot; v{{ item.version }}</span>
+      <span class="theme-card__name">{{ item.title }}</span>
+      <span class="theme-card__blurb">{{ item.description }}</span>
+      <span class="news-card__more">{{ ui.read }}</span>
+    </span>
+  </a>
+{%- endfor %}
+</div>

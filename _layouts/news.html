@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{%- comment -%}
+  A news article: one feature, explained with pictures. To write one:
+
+    1. news/<name>.md, with the front matter of news/teams.md. `article: <name>` is what ties
+       the translations together, and what the game's "Read more" button names
+       (NEWS_ARTICLES in CrazyPoly3/tools/gen_release_notes.py) - so the address must not
+       change once a build has shipped with it.
+    2. Its shots: ARTICLES in tools/news_shots.py.
+    3. A translation is <lang>/news/<name>.md with the same `article`, and a block for the
+       language in _data/news_ui.yml. The rest finds it by itself.
+
+  It goes live before the release that links to it does.
+{%- endcomment -%}
+{%- assign ui = site.data.news_ui[page.lang] -%}
+<div class="news-bar">
+  <a class="crumb" href="{{ ui.index }}">&larr; {{ ui.all }}</a>
+  {% include news_lang.html %}
+</div>
+
+<h1>{{ page.title }}</h1>
+<p class="news-meta">{% include news_date.html date=page.date %} &middot; {{ ui.version }} {{ page.version }}</p>
+
+<img class="theme-hero" src="{{ page.image }}" width="720" height="405" alt="{{ page.image_alt }}">
+
+{{ content }}
+
+<a class="play-badge play-badge--end" href="https://play.google.com/store/apps/details?id=com.neathippo.crazypolyfree">
+  <img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
+</a>

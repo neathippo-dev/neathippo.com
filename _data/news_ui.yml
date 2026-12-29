@@ -1,0 +1,19 @@
+# The words around a news article, by the language it is written in (a page's `lang`). An
+# article in a language that is not here yet needs a block of its own first.
+en:
+  name: English
+  news: News
+  index: /news/
+  all: All news
+  version: New in version
+  read: Read more
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+
+uk:
+  name: Українська
+  news: Новини
+  index: /uk/news/
+  all: Усі новини
+  version: Нове у версії
+  read: Докладніше
+  months: [січня, лютого, березня, квітня, травня, червня, липня, серпня, вересня, жовтня, листопада, грудня]
