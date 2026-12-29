@@ -23,7 +23,7 @@ charge rent and be the last one standing &mdash; but the shortcuts are new.
 ## Six heroes
 
 Before the game, everyone picks a hero. Each has a skill that always works, and a
-stronger one that has to be charged by the Full Moon &mdash; some by the Magic Circle too.
+stronger one that has to be charged by the Full Moon or the Magic Circle.
 
 - **Skeleton** &mdash; not even bankruptcy keeps it down. It rises once a game with money
   in hand and everything it owned, and its rents are paid even from the Cemetery. Charged:
@@ -42,8 +42,7 @@ stronger one that has to be charged by the Full Moon &mdash; some by the Magic C
 ## Charged skills in action
 
 The Full Moon rises every few rounds and charges every hero at once; the Magic Circle
-charges a hero who stops in it &mdash; all but the Witch, who answers only to the moon. A
-charged hero's skill shows up as a button on the hero panel, under the players list. It
+charges a hero who stops in it. A charged hero's skill shows up as a button on the hero panel, under the players list. It
 works once, on that player's turn, and then the hero waits for the next charge. The Ghost needs no button: its offer comes up
 when there is rent to pay.
 
@@ -80,7 +79,7 @@ brains and gets paid for it &mdash; the Glutton twice over.
 
 - **The Cemetery** stands in for the jail. While you sit there, your businesses earn no
   rent &mdash; unless you are the Skeleton.
-- **The Portal** jumps you to a business of yours, or one still for sale, for a fee.
+- **The Portal** jumps you to any business for a fee. If it is a rival's, you pay its rent.
 - **Trick or Treat** hands you a Treasure Chest card, or lets you rob somebody richer.
 - **The Magic Circle** charges a hero's power, and no zombie or vampire can bite a hero
   standing in it.
@@ -110,9 +109,9 @@ against people or zombies.
     <figcaption>The bank works the same: credit, mortgages and buying back what you mortgaged.</figcaption>
   </figure>
   <figure>
-    <img src="/assets/themes/halloween/rob.webp" width="720" height="405" loading="lazy"
-         alt="Robbing the bank in the Halloween game mode, with the odds shown.">
-    <figcaption>Rob the bank, if you dare &mdash; get caught and it is the Cemetery, not the jail.</figcaption>
+    <img src="/assets/themes/halloween/trick_or_treat.webp" width="720" height="405" loading="lazy"
+         alt="The Trick or Treat window: a treat, or a trick on Emma, who has the most cash.">
+    <figcaption>Trick or Treat: a Chest card, or a go at the richest player's cash &mdash; get caught and it is the Cemetery.</figcaption>
   </figure>
 </div>
 

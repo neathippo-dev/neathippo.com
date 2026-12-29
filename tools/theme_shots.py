@@ -11,10 +11,11 @@
 #
 # then commit. Run from anywhere; the game repo is found beside this one (_paths.py).
 #
-# Two of the harness's shots do not fit Halloween, and are left out of its set on
+# Some of the harness's shots do not fit Halloween, and are left out of its set on
 # purpose: `card` and `deal` touch fixed cell numbers chosen on the classic layout, which
 # on the Halloween board are Chance cells - the card comes out as the Chance help and the
 # deal with a Chance popup over it. The online room and the hero picker stand in for them.
+# Nor does `rob`: Trick or Treat stands where the bank robbery would.
 import argparse
 import json
 import os
@@ -37,7 +38,8 @@ THEMES = {
     "classic": [("board", "board", 3), ("buy", "buy", None), ("deal", "deal", None),
                 ("rob", "rob", None), ("card", "card", None)],
     "halloween": [("board", "board", 2), ("heroes", "heroes", None),
-                  ("lobby", "lobby", None), ("bank", "bank", None), ("rob", "rob", None),
+                  ("lobby", "lobby", None), ("bank", "bank", None),
+                  ("trick_or_treat", "trick_or_treat", None),
                   # The charged skills at work (the harness's hero_* shots).
                   ("skill_moon", "hero_fullmoon", None), ("skill_broom", "hero_broom", None),
                   ("skill_lantern", "hero_lantern", None),

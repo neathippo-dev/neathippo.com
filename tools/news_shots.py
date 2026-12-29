@@ -42,6 +42,19 @@ ARTICLES = {
             "escape": {"shot": "xmas_escape", "theme": "christmas", "hero": 5},
         },
     },
+    # As Christmas, the mode's own page in English: /themes/halloween/.
+    "halloween": {
+        "langs": ["uk"],
+        "shots": {
+            "board": {"shot": "board", "theme": "halloween", "reaction": 2},
+            "heroes": {"shot": "heroes", "theme": "halloween"},
+            "moon": {"shot": "hero_fullmoon", "theme": "halloween", "hero": 3},
+            "broom": {"shot": "hero_broom", "theme": "halloween", "hero": 3},
+            "lantern": {"shot": "hero_lantern", "theme": "halloween", "hero": 2},
+            "night": {"shot": "hero_night", "theme": "halloween", "hero": 5},
+            "trick_or_treat": {"shot": "trick_or_treat", "theme": "halloween"},
+        },
+    },
     "monthly-prizes": {
         "langs": ["en", "uk"],
         "scene": "preview_leaderboard_screen",
