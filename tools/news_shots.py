@@ -29,6 +29,19 @@ DST = os.path.join(SITE, "assets", "news")
 # two-column grid has no gap. With `scene`, a preview scene of the game's test/manual, a
 # shot is that scene's arguments instead, and `names` the players on it by language.
 ARTICLES = {
+    # In English the news is the game mode's own page, /themes/christmas/.
+    "christmas": {
+        "langs": ["uk"],
+        "shots": {
+            "board": {"shot": "board", "theme": "christmas", "reaction": 2},
+            "heroes": {"shot": "heroes", "theme": "christmas"},
+            "midnight": {"shot": "xmas_midnight", "theme": "christmas", "hero": 4},
+            "freeze": {"shot": "xmas_freeze", "theme": "christmas", "hero": 2},
+            "snowball": {"shot": "xmas_snowball", "theme": "christmas", "hero": 3},
+            "gnawed": {"shot": "xmas_gnawed", "theme": "christmas"},
+            "escape": {"shot": "xmas_escape", "theme": "christmas", "hero": 5},
+        },
+    },
     "monthly-prizes": {
         "langs": ["en", "uk"],
         "scene": "preview_leaderboard_screen",

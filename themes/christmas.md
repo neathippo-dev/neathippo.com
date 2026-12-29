@@ -53,6 +53,29 @@ Midnight, decorated round by round, its star lit when Midnight strikes. A charge
 power shows up as a button on the hero panel beside the board; the Reindeer needs no
 button, because his offer comes up when there is rent to pay.
 
+<div class="shots">
+  <figure>
+    <img src="/assets/themes/christmas/skill_midnight.webp" width="720" height="405" loading="lazy"
+         alt="A Midnight message over the board, the star lit on the tree, and the Elf's hero panel saying charged, with a Night shift button.">
+    <figcaption>Midnight! The star is lit, rents are up, and the Elf's panel now offers his night shift.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/themes/christmas/skill_freeze.webp" width="720" height="405" loading="lazy"
+         alt="The Snow Queen picking a rival's business: its colour group is lit, and most of the board is greyed out.">
+    <figcaption>Freeze: the Snow Queen picks one business, and its whole colour group goes under the ice.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/themes/christmas/skill_snowball.webp" width="720" height="405" loading="lazy"
+         alt="The Snowman's window asking whom to throw the snowball at.">
+    <figcaption>Snowball: the Snowman picks a rival to knock back.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/themes/christmas/skill_escape.webp" width="720" height="405" loading="lazy"
+         alt="The Reindeer's window: pay 1169 and roll again, or pay the rent of 3440.">
+    <figcaption>Run: the Reindeer can pay 1169 of a 3440 rent and roll again.</figcaption>
+  </figure>
+</div>
+
 ## The Mouse King's army
 
 Robots play Christmas as mice: the **Mouseling**, the **Mouse** and the **Mouse King**,
@@ -60,6 +83,14 @@ from easy to hard. A mouse that stops on a hero's business can gnaw through its 
 and the business pays no rent for a few rounds unless it is mended &mdash; the Mouse King
 gnaws the whole colour group at once. Mice steal from the gift pile under the Tree as
 they pass, and a mouse in the Ice Cave finds cheese.
+
+<div class="shots">
+  <figure>
+    <img src="/assets/themes/christmas/gnawed.webp" width="720" height="405" loading="lazy"
+         alt="The card of a business with a hotel that mice have gnawed: no rent for 3 rounds.">
+    <figcaption>The mice have been here: even a hotel earns no rent until its lights are mended or the rounds run out.</figcaption>
+  </figure>
+</div>
 
 ## A board of its own
 

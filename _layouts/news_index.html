@@ -14,7 +14,7 @@ layout: default
 {%- assign articles = site.pages | where: "layout", "news" | where: "lang", page.lang | sort: "date" | reverse -%}
 <div class="news-list">
 {%- for item in articles %}
-  <a class="theme-card news-card" href="{{ item.url }}">
+  <a class="theme-card news-card" href="{{ item.link | default: item.url }}">
     <img src="{{ item.image }}" width="720" height="405" alt="">
     <span class="theme-card__body">
       <span class="news-meta">{% include news_date.html date=item.date %} &middot; v{{ item.version }}</span>

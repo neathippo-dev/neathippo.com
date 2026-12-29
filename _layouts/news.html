@@ -12,6 +12,10 @@ layout: default
     3. A translation is <lang>/news/<name>.md with the same `article`, and a block for the
        language in _data/news_ui.yml. The rest finds it by itself.
 
+  News that another page of the site already tells (a game mode's own page) is front matter
+  with `link: <that page>` and a line pointing there: the list links straight to it, and the
+  article's address, which the game opens, leads on to it. See news/christmas.md.
+
   It goes live before the release that links to it does.
 {%- endcomment -%}
 {%- assign ui = site.data.news_ui[page.lang] -%}

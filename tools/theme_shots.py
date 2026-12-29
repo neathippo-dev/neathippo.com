@@ -30,8 +30,9 @@ DST = os.path.join(SITE, "assets", "themes")
 
 # (file name, harness shot, reaction or None). The first of each is the theme's board:
 # its card on the landing page and the big picture at the top of its page. The other four
-# are the page's gallery - four, so the two-column grid is even. Halloween has four more,
-# its heroes' charged skills, for a gallery of their own.
+# are the page's gallery - four, so the two-column grid is even. Halloween and Christmas have
+# four more, their heroes' charged skills, for a gallery of their own, and Christmas one that
+# stands alone, full width: a business the mice have gnawed.
 THEMES = {
     "classic": [("board", "board", 3), ("buy", "buy", None), ("deal", "deal", None),
                 ("rob", "rob", None), ("card", "card", None)],
@@ -44,14 +45,20 @@ THEMES = {
     "west": [("board", "board", 3), ("buy", "buy", None), ("deal", "deal", None),
              ("rob", "rob", None), ("card", "card", None)],
     # Christmas deals on Halloween's layout, so `card` and `deal` miss the same way, and
-    # it has no bank robbery at all (the Fireplace stands there). Its heroes' powers have
-    # no harness shots yet, so there is no second gallery.
+    # it has no bank robbery at all (the Fireplace stands there).
     "christmas": [("board", "board", 2), ("heroes", "heroes", None),
-                  ("lobby", "lobby", None), ("bank", "bank", None), ("buy", "buy", None)],
+                  ("lobby", "lobby", None), ("bank", "bank", None), ("buy", "buy", None),
+                  # The powers at work, and what the mice do (the harness's xmas_* shots).
+                  ("skill_midnight", "xmas_midnight", None),
+                  ("skill_freeze", "xmas_freeze", None),
+                  ("skill_snowball", "xmas_snowball", None),
+                  ("skill_escape", "xmas_escape", None), ("gnawed", "xmas_gnawed", None)],
 }
 
-# Seat 0's hero for each charged-skill shot (cp::Hero: 2 Pumpkin, 3 Witch, 5 Vampire).
-SKILL_HEROES = {"hero_fullmoon": 3, "hero_broom": 3, "hero_lantern": 2, "hero_night": 5}
+# Seat 0's hero for each charged-skill shot (cp::Hero: 2 Pumpkin, 3 Witch, 5 Vampire;
+# cp::ChristmasHero: 2 Snow Queen, 3 Snowman, 4 Elf, 5 Reindeer).
+SKILL_HEROES = {"hero_fullmoon": 3, "hero_broom": 3, "hero_lantern": 2, "hero_night": 5,
+                "xmas_midnight": 4, "xmas_freeze": 2, "xmas_snowball": 3, "xmas_escape": 5}
 
 
 def render(only=()):
@@ -67,7 +74,7 @@ def render(only=()):
         shots = [s for s in shots if s.name in only]
     batch = ss.build_jobs(shots, ["en"], ss.Path(OUT), "web", "1920x1080", 30,
                           caption=False)
-    # The hero_* shots name the hero in seat 0, whose skill is on the board.
+    # The hero_* and xmas_* shots name the hero in seat 0, whose skill is on the board.
     for job in batch["shots"]:
         if job["shot"] in SKILL_HEROES:
             job["hero"] = SKILL_HEROES[job["shot"]]
