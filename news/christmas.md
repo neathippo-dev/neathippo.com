@@ -1,6 +1,6 @@
 ---
 layout: news
-title: "Christmas: six heroes against the Mouse King"
+title: "Christmas: heroes, mice and Midnight"
 description: "A new game mode with a snowy board of its own: heroes with powers, robots that play as mice, and Midnight every seven rounds."
 lang: en
 article: christmas
