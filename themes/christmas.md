@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Christmas game mode"
-description: "CrazyPoly's Christmas game mode: a snowy board with rules of its own - six winter heroes with powers, the Mouse King's army, Midnight, an Ice Rink, a Christmas Tree and a Fireplace."
+description: "CrazyPoly's Christmas game mode: a snowy board with rules of its own - six winter heroes with powers, robots that play as mice, Midnight, an Ice Rink, a Christmas Tree and a Fireplace."
 permalink: /themes/christmas/
 ---
 
@@ -16,8 +16,8 @@ permalink: /themes/christmas/
      alt="The Christmas board mid-game: snow, a big Christmas tree in the middle, Santa's turn and a mouse in the Ice Cave.">
 
 The Christmas game mode is a game of its own. It is a snowy board with rules of its own:
-every player picks a winter hero with a power, the robots play as the Mouse King's
-army, and Midnight decides when the powers wake up. The goal is the same as ever
+every player picks a winter hero with a power, the robots play as mice, and Midnight
+decides when the powers wake up. Everybody plays for themselves, and the goal is the same as ever
 &mdash; buy, build, charge rent and be the last one standing &mdash; but the ways to get
 there are new.
 
@@ -76,10 +76,11 @@ button, because his offer comes up when there is rent to pay.
   </figure>
 </div>
 
-## The Mouse King's army
+## Mind the mice
 
 Robots play Christmas as mice: the **Mouseling**, the **Mouse** and the **Mouse King**,
-from easy to hard. A mouse that stops on a hero's business can gnaw through its lights,
+from easy to hard. They are not a team: every mouse, like every hero, plays for itself.
+A mouse that stops on a hero's business can gnaw through its lights,
 and the business pays no rent for a few rounds unless it is mended &mdash; the Mouse King
 gnaws the whole colour group at once. Mice steal from the gift pile under the Tree as
 they pass, and a mouse in the Ice Cave finds cheese.
